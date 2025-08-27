@@ -97,8 +97,8 @@ function Agent() {
                     <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mb-4">
                         <span className="text-2xl">🤖</span>
                     </div>
-                    <h1 className="text-4xl font-bold text-white mb-2">AI QA Agent</h1>
-                    <p className="text-slate-300">Ask questions about your audio, image, or video files</p>
+                    <h1 className="text-4xl font-bold text-white mb-2">Sight and Sound Agent</h1>
+                    <p className="text-slate-300">Ask questions about your audio, image, or video files, you can summarize video context as well.</p>
                 </div>
 
                 {/* Session Controls */}
@@ -178,7 +178,7 @@ function Agent() {
                                             className="w-full px-4 py-3 bg-slate-700/50 border border-slate-600 rounded-xl text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                                         />
                                         <div className="absolute right-3 top-1/2 transform -translate-y-1/2 text-slate-400">
-                                            ❓
+
                                         </div>
                                     </div>
                                     <p className="text-xs text-slate-400">Press Enter to submit</p>
@@ -201,7 +201,7 @@ function Agent() {
                                         </div>
                                     ) : (
                                         <div className="flex items-center justify-center space-x-2">
-                                            <span>🚀</span>
+                                            <span></span>
                                             <span>Ask Question</span>
                                         </div>
                                     )}
